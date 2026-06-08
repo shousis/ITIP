@@ -1,0 +1,5 @@
+http://localhost:8080/hello	Привет, Spring Boot!
+http://localhost:8080/goodbye	До свидания, Spring Boot!
+http://localhost:8080/greet?name=Иван	Привет, Иван!
+http://localhost:8080/userinfo?name=Анна&age=25	Пользователь: Анна, возраст: 25 лет
+http://localhost:8080/notify?message=Hi&email=test@test.com выводит аннотацию
